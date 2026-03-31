@@ -1,0 +1,9 @@
+[submodule "api-gateway"]
+	path = api-gateway
+	url = https://github.com/DanithaHk/api-gateway.git
+[submodule "discovery-server"]
+	path = discovery-server
+	url = https://github.com/DanithaHk/discovery-server.git
+[submodule "config-server"]
+	path = config-server
+	url = https://github.com/DanithaHk/config-server.git
